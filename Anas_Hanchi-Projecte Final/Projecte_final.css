@@ -1,0 +1,154 @@
+/* ===== ESTIL GENERAL ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom right, #eef2ff, #dde1ff);
+   background-image: url(porsche-mission-r-prototipo-frontal-lateral.png);
+    color: #222;
+}
+
+/* ===== CAPÇALERA ===== */
+header {
+    background-color: #2f2f2f;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== MENÚ LATERAL ===== */
+.index {
+    position: fixed;
+    top: 120px;
+    left: 20px;
+
+    background-color: #333;
+    padding: 25px 35px; /* Més ample */
+    border-radius: 18px;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+
+    width: 180px; /*  Amplada augmentada */
+}
+
+.index ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.index li {
+    margin: 18px 0; /*  Espai entre opcions */
+}
+
+.index a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #fff;
+    font-size: 20px; /*  Text més gran */
+   
+}
+
+.index a:hover {
+    color: #aaccff;
+    padding-left: 5px;
+}
+
+/* ===== CONTENIDORS ===== */
+.contenidor {
+    background-color: white;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    max-width: 900px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+
+    margin-left: 260px; /* AUGMENTAR DISTÀNCIA DEL MENÚ */
+}
+
+
+/* ===== TAULA ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th, td {
+    border: 1px solid #aaa;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #f0f0f5;
+    font-weight: bold;
+}
+
+/* ===== GRID JOCS ===== */
+.grid-jocs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.joc {
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.12);
+    text-align: center;
+    
+}
+
+
+
+.joc iframe {
+    width: 100%;
+    height: 200px;
+    border-radius: 12px;
+}
+
+/* ===== VÍDEO GENERAL ===== */
+.video {
+    display: flex;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+video {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 12px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    .index {
+        position: static;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .contenidor {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+
+    .joc iframe {
+        height: 180px;
+    }
+}
